@@ -130,7 +130,7 @@ const HeroSection = () => {
             className="hero-garamond"
             style={{ fontSize: "14px", fontWeight: 500, letterSpacing: "0.18em", opacity: 0.55, textTransform: "uppercase" }}
           >
-            CH · Koteshwar
+            Koteshwar Chinnolla
           </span>
 
           <span
@@ -244,38 +244,69 @@ const HeroSection = () => {
             }}
           >
             {/* Name block */}
-            <div style={{ borderLeft: "2px solid currentColor", paddingLeft: "14px" }}>
-              <h1
-                className="hero-garamond"
-                style={{ fontSize: "28px", fontWeight: 500, lineHeight: 1.1, letterSpacing: "-0.01em", margin: "0 0 4px" }}
-              >
-                Chinnolla Koteshwar
-              </h1>
-              <p style={{ fontSize: "11.5px", opacity: 0.45, letterSpacing: "0.13em", textTransform: "uppercase", margin: 0, fontWeight: 400 }}>
-                Associate Software Engineer · IEEE Researcher
-              </p>
-            </div>
+<div style={{ borderLeft: "2px solid currentColor", paddingLeft: "14px" }}>
+  <h1
+    className="hero-garamond"
+    style={{
+      fontSize: "28px",
+      fontWeight: 500,
+      lineHeight: 1.1,
+      letterSpacing: "-0.01em",
+      margin: "0 0 4px"
+    }}
+  >
+    Chinnolla Koteshwar
+  </h1>
 
-            {/* Bio */}
-            <p style={{ fontSize: "13.5px", lineHeight: 1.78, opacity: 0.7, margin: 0, maxWidth: "440px" }}>
-              Engineer at{" "}
-              <strong style={{ opacity: 1, fontWeight: 500 }}>Anasol Consultancy Services</strong>{" "}
-              building production-grade systems across{" "}
-              <strong style={{ opacity: 1, fontWeight: 500 }}>Agentic AI, robotics, and cloud infrastructure</strong>.
-              Researching world models and reinforcement learning grounded in physics-first principles.
-            </p>
+  <p style={{
+    fontSize: "11.5px",
+    opacity: 0.45,
+    letterSpacing: "0.13em",
+    textTransform: "uppercase",
+    margin: 0,
+    fontWeight: 400
+  }}>
+    Robotics & AI Research Student
+  </p>
+</div>
 
-            {/* Tags */}
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
-              {["Agentic AI", "Reinforcement Learning", "World Models", "Cloud Infrastructure", "Robotics", "Physics-Based AI"].map((tag) => (
-                <span key={tag} className="hero-tag" style={{ opacity: 0.7 }}>{tag}</span>
-              ))}
-            </div>
-          </div>
-        </div>
+{/* Bio */}
+<p style={{
+  fontSize: "13.5px",
+  lineHeight: 1.78,
+  opacity: 0.7,
+  margin: 0,
+  maxWidth: "440px"
+}}>
+  Master's student in Autonomy Technologies at{" "}
+  <strong style={{ opacity: 1, fontWeight: 500 }}>
+    Friedrich-Alexander University Erlangen-Nuremberg (FAU)
+  </strong>,
+  Germany, with a background in Electronics and Communication Engineering.
+  My interests lie in intelligent autonomous systems, robotics, and integrating
+  artificial intelligence with physical systems. I am particularly interested
+  in world models, reinforcement learning, and physics-based approaches to
+  autonomous decision-making.
+</p>
+
+{/* Research Interests */}
+<div style={{ display: "flex", flexWrap: "wrap", gap: "6px" }}>
+  {[
+    "Autonomous Systems",
+    "Robotics",
+    "Reinforcement Learning",
+    "World Models",
+    "Physics-Based AI",
+    "Agentic AI"
+  ].map((tag) => (
+    <span key={tag} className="hero-tag" style={{ opacity: 0.7 }}>
+      {tag}
+    </span>
+  ))}
+</div>
 
         {/* ── Stats row ───────────────────────────── */}
-        <div
+        {/* <div
           className="hero-stats-grid"
           style={{
             display: "grid",
@@ -310,7 +341,7 @@ const HeroSection = () => {
               </span>
             </div>
           ))}
-        </div>
+        </div> */}
 
         {/* ── Footer ──────────────────────────────── */}
         <div
@@ -328,7 +359,7 @@ const HeroSection = () => {
         >
           <span style={{ display: "flex", alignItems: "center", gap: "6px", fontSize: "12px", opacity: 0.4 }}>
             <MapPin size={12} strokeWidth={1.5} />
-            Hyderabad, India
+            Erlangen, Germany
           </span>
 
           <div className="hero-footer-btns" style={{ display: "flex", gap: "8px" }}>
